@@ -12,7 +12,7 @@
   <button onclick="sendMessage()">Send</button>
 
   <script>
-    const backendUrl = "http://localhost:3000/api/messages"; // local testing
+    const backendUrl = "https://tp-exam-chat-backend.onrender.com/api/messages"; // local testing
 
     async function loadMessages() {
       const res = await fetch(backendUrl);
